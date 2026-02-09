@@ -1,0 +1,6 @@
+python - 3.13.12
+netmiko - 4.6.0
+paramiko - 4.0.0
+
+I wrote this as a reference and example of how netmiko works.
+It is for example purposes only and serves no purpose in a lab or production environment.
